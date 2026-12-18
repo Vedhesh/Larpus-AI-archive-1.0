@@ -1,0 +1,6 @@
+{
+  "name": "Larpus AI",
+  "description": "AI-powered HTML5 Canvas animation studio with deterministic rendering, narration sync, and client-side MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
